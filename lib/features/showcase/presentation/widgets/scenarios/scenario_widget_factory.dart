@@ -9,6 +9,8 @@ import 'chat_scenario.dart';
 import 'login_scenario.dart';
 import 'purchase_scenario.dart';
 import 'profile_scenario.dart';
+import 'scroll_scenario.dart';
+import 'selectable_text_scenario.dart';
 import 'settings_scenario.dart';
 
 class ScenarioWidgetFactory {
@@ -24,6 +26,10 @@ class ScenarioWidgetFactory {
         return SettingsScenario(style: style);
       case ShowcaseScenario.chat:
         return ChatScenario(style: style);
+      case ShowcaseScenario.scroll:
+        return ScrollScenario(style: style);
+      case ShowcaseScenario.selectableText:
+        return SelectableTextScenario(style: style);
     }
   }
 }
